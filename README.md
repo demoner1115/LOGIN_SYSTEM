@@ -1,7 +1,7 @@
 # INTRA_SYSTEM 서버 실행 명령어
 
 ```powershell
-python -m uvicorn main:app --reloadpython -m uvicorn main:app --reload
+python -m uvicorn main:app --reload
 ```
 
 - `main:app` → main.py 안의 FastAPI 인스턴스
