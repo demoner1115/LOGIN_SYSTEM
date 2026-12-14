@@ -1,4 +1,9 @@
-# INTRA_SYSTEM 서버 실행 명령어
+#소개
+LOGIN_SYSTEM은 Python과 FastAPI를 기반으로 개발한 사용자 인증 시스템입니다.
+
+사용자 등록 및 로그인 기능을 구현하고, JWT 기반 토큰 인증과 비밀번호 해싱을 통해 안전한 인증 환경을 구축하는 것을 목표로 합니다.
+
+#LOGIN_SYSTEM 서버 실행 명령어
 
 ```powershell
 python -m uvicorn main:app --reload
